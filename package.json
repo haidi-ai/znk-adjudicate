@@ -1,0 +1,53 @@
+{
+  "name": "znk-adjudicate",
+  "version": "0.1.0",
+  "description": "ZNK adjudication API in one command: B-rep geometry + 20 three-state rules + a recomputable evidence pack. Zero-dependency client (license-free demo on the official sample; own files need an account).",
+  "type": "module",
+  "bin": {
+    "znk-adjudicate": "bin/znk.js",
+    "znk": "bin/znk.js"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "package.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "demo": "node bin/znk.js",
+    "help": "node bin/znk.js --help",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "cad",
+    "geometry",
+    "step",
+    "stl",
+    "dxf",
+    "brep",
+    "manufacturing",
+    "dfm",
+    "adjudication",
+    "znk",
+    "cli"
+  ],
+  "author": "鐩婂垎鐢板啘涓氱鎶€鍙戝睍锛堟捣鍗楋級鏈夐檺鍏徃 (ZNGL project)",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haidi-ai/znk-adjudicate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haidi-ai/znk-adjudicate/issues"
+  },
+  "homepage": "https://github.com/haidi-ai/znk-adjudicate#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
